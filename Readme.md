@@ -1,6 +1,6 @@
-# MagicUno
+# 2-Player Life Counter
 
-MagicUno is a browser-based life counter and round tracker for two-player tabletop card games, inspired by Magic: The Gathering. Customize each player's name and starting life total, then track the match through an animated, fantasy-themed interface.
+This is a browser-based life counter and round tracker for two-player tabletop card games. Customize each player's name and starting life total, then track the match through an animated, fantasy-themed interface.
 
 ## Features
 
